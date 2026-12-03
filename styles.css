@@ -83,3 +83,16 @@ body{background:#0c0f14;background-image:radial-gradient(ellipse 95% 650px at 10
 @media(max-width:800px){.resume-sheet{padding:30px}.resume-columns{grid-template-columns:1fr;gap:34px}.resume-sidebar{border-right:0;border-bottom:1px solid var(--line);padding:0 0 30px;display:grid;grid-template-columns:1fr 1fr;gap:26px}.resume-sidebar .resume-section{margin-top:0}.resume-avatar{width:88px;height:88px}.resume-heading{align-items:flex-start}}
 @media(max-width:540px){.resume-page{width:calc(100% - 28px);padding-top:22px}.resume-toolbar{align-items:stretch;gap:10px}.resume-toolbar .button{font-size:.875rem;padding:10px 12px;flex:1}.resume-sheet{padding:25px 20px}.resume-heading{position:relative;display:block}.resume-heading .resume-kicker{padding-right:68px;min-height:40px}.resume-avatar{position:absolute;right:0;top:0;width:54px;height:54px}.resume-heading h1{font-size:2.5rem}.resume-sidebar{grid-template-columns:1fr;gap:32px}.resume-project-top{display:block}.resume-project-top .resume-date{display:block;margin-bottom:8px}.dialog-story section{padding:18px}}
 @media print{.resume-sheet{box-shadow:none;background:none;padding:0}.resume-heading{padding-bottom:20px}.resume-avatar{display:none}.resume-columns{display:block}.resume-sidebar{border:0;padding:0;display:block}.resume-section{margin-bottom:25px}.resume-project{border-color:#bbb;break-inside:avoid}.resume-project:before{background:#555}.resume-heading .resume-kicker,.resume-heading .resume-specialty,.resume-section h3,.resume-project-top h3,.resume-project .resume-project-role,.resume-project .resume-award,.resume-section #resume-highlights h3,.resume-section #resume-highlights p,.resume-chips li,.resume-gpa,#resume-location{color:#222}.resume-section #resume-highlights li,.resume-chips li{background:none;border-color:#ccc}.resume-section .ui-icon{color:#444}}
+
+/* One neutral surface treatment across sections and project details. */
+:root{--panel-bg:#151b24;--panel-border:#343e4b;--panel-radius:14px;--icon-ink:#c3cfde}
+.project-card,.project-card+.project-card,.skill-panel,.highlights .experience-card,.contact,.resume-sheet,#project-dialog,.dialog-story section,.project-recognition,.resume-section #resume-highlights li{background:var(--panel-bg);border:1px solid var(--panel-border);border-radius:var(--panel-radius)}
+#project-dialog .dialog-top{background:var(--panel-bg)}
+.project-recognition .recognition-label,#dialog-content .project-recognition h3{color:#dce5f1}
+.dialog-facts dt{font-size:.875rem;text-transform:none;letter-spacing:0;color:#b9c8da;gap:9px}
+.dialog-facts dt .ui-icon{display:block;width:20px;height:20px;flex:0 0 20px;color:var(--icon-ink)}
+.dialog-facts dd{padding-left:29px}
+#dialog-content .dialog-story h3{display:flex;align-items:center;gap:12px;font-size:1.0625rem;margin-bottom:16px}
+.dialog-story h3 .ui-icon{display:block;box-sizing:content-box;width:23px;height:23px;flex:0 0 23px;padding:9px;background:#ffffff04;border:1px solid var(--panel-border);border-radius:10px;color:var(--icon-ink)}
+.recognition-label .ui-icon{display:block;color:var(--icon-ink)}
+@media print{.resume-sheet,.resume-section #resume-highlights li{background:none;border-color:#bbb}.resume-sheet{border:0}}
