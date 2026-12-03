@@ -96,3 +96,6 @@ body{background:#0c0f14;background-image:radial-gradient(ellipse 95% 650px at 10
 .dialog-story h3 .ui-icon{display:block;box-sizing:content-box;width:23px;height:23px;flex:0 0 23px;padding:9px;background:#ffffff04;border:1px solid var(--panel-border);border-radius:10px;color:var(--icon-ink)}
 .recognition-label .ui-icon{display:block;color:var(--icon-ink)}
 @media print{.resume-sheet,.resume-section #resume-highlights li{background:none;border-color:#bbb}.resume-sheet{border:0}}
+
+/* Illustrated project covers retain smooth edges at every screen size. */
+.game-cover img,.visual.project-art img{image-rendering:auto}.visual.project-art{padding-top:0;height:auto;aspect-ratio:16/10}.visual.project-art:before,.visual.project-art:after{content:none}
