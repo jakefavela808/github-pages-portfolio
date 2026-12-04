@@ -21,6 +21,26 @@
   ],
   "projects": [
     {
+      "title": "RollABall",
+      "category": "Survival action game",
+      "role": "Sole developer",
+      "institution": "Chapman University",
+      "year": "Aug–Dec 2026",
+      "tools": "Unity, C#",
+      "image": "assets/rollaball-level-one.webp",
+      "imageAlt": "The first playable RollABall level, captured directly from its Unity scene.",
+      "visual": "rollaball",
+      "playUrl": "games/rollaball/",
+      "liveUrl": "",
+      "sourceUrl": "",
+      "cardSummary": "A roll-a-ball survival action game with enemy waves, character and ball choices, and upgrades.",
+      "summary": "A Unity class project developed at Chapman University from August to December 2026. As the sole developer, I created a roll-a-ball survival action game inspired by the wave-survival genre.",
+      "resumeSummary": "Developed a roll-a-ball survival action game as a solo class project, including movement, combat, enemy waves, upgrades, menus, and progression.",
+      "problem": "Create a fast-paced survival game built around rolling movement, avoiding enemies, and growing stronger throughout each run.",
+      "approach": "As the sole developer, I built the game’s movement and combat systems, enemy waves, experience and upgrades, character and ball selection, menus, tutorials, and progression across multiple stages.",
+      "outcome": "A complete solo class project combining roll-a-ball controls with wave-survival gameplay, player upgrades, and multiple environments."
+    },
+    {
       "id": "monster-rush",
       "title": "Monster Rush",
       "category": "Tower defense game",
@@ -69,26 +89,6 @@
       "awardDate": "May 2026",
       "awardImage": "assets/whitehat-showcase.webp",
       "awardImageAlt": "Jacob Favela presenting the WhiteHat cybersecurity game poster at Chapman University."
-    },
-    {
-      "title": "RollABall",
-      "category": "Survival action game",
-      "role": "Sole developer",
-      "institution": "Chapman University",
-      "year": "Aug–Dec 2026",
-      "tools": "Unity, C#",
-      "image": "assets/rollaball-world.webp",
-      "imageAlt": "Actual RollABall desert environment with low-poly mountains, rocks, and vegetation.",
-      "visual": "rollaball",
-      "playUrl": "games/rollaball/",
-      "liveUrl": "",
-      "sourceUrl": "",
-      "cardSummary": "A roll-a-ball survival action game with enemy waves, character and ball choices, and upgrades.",
-      "summary": "A Unity class project developed at Chapman University from August to December 2026. As the sole developer, I created a roll-a-ball survival action game inspired by the wave-survival genre.",
-      "resumeSummary": "Developed a roll-a-ball survival action game as a solo class project, including movement, combat, enemy waves, upgrades, menus, and progression.",
-      "problem": "Create a fast-paced survival game built around rolling movement, avoiding enemies, and growing stronger throughout each run.",
-      "approach": "As the sole developer, I built the game’s movement and combat systems, enemy waves, experience and upgrades, character and ball selection, menus, tutorials, and progression across multiple stages.",
-      "outcome": "A complete solo class project combining roll-a-ball controls with wave-survival gameplay, player upgrades, and multiple environments."
     },
     {
       "id": "aliens",
