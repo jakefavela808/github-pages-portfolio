@@ -32,7 +32,7 @@
       "cardSummary": "A tower-defense game with monster waves, strategic tower placement, and a guided tutorial.",
       "resumeSummary": "Developed menus, gameplay UI, and tutorials; refined visuals, audio, balancing, and player feedback. Defined difficulty, checkpoint saving, and menu-to-game transitions.",
       "visual": "study",
-      "image": "assets/monster-rush-cover.png",
+      "image": "assets/monster-rush-cover.webp",
       "imageAlt": "Monster Rush menu artwork showing fantasy heroes defending a forest path against insect monsters.",
       "playUrl": "games/monster-rush/",
       "playGenre": "Tower defense",
@@ -50,7 +50,7 @@
       "year": "Aug 2025–May 2026",
       "summary": "A 2D, top-down RPG built in Unity to introduce younger students to cybersecurity through interactive gameplay. As lead programmer, I developed the systems that connect its world, characters, and lessons.",
       "visual": "whitehat",
-      "image": "assets/whitehat-knight-cover.png",
+      "image": "assets/whitehat-knight-cover.webp",
       "imageAlt": "Illustrated WhiteHat cover showing the game’s red-plumed knight defending a tropical island bridge against green goblins.",
       "role": "Lead programmer",
       "tools": "Unity",
@@ -67,7 +67,7 @@
       "awardTitle": "2nd Place",
       "awardEvent": "Chapman University GCI Spring Showcase",
       "awardDate": "May 2026",
-      "awardImage": "assets/whitehat-showcase.png",
+      "awardImage": "assets/whitehat-showcase.webp",
       "awardImageAlt": "Jacob Favela presenting the WhiteHat cybersecurity game poster at Chapman University."
     },
     {
@@ -77,7 +77,7 @@
       "year": "Nov–Dec 2025",
       "summary": "A team-developed Unity game centered on responsive gameplay systems. I led programming for enemy AI, combat, player health, hazards, animations, and level functionality.",
       "visual": "aliens",
-      "image": "assets/aliens-action-cover.png",
+      "image": "assets/aliens-action-cover.webp",
       "imageAlt": "Illustrated Aliens cover: a green-armored hero leaps between city rooftops while battling hovering drones.",
       "role": "Lead programmer",
       "tools": "Unity, GitHub",
@@ -114,6 +114,6 @@
   "education": "Chapman University · August 2024–present\nB.S. Data Science · Game Development Programming minor",
   "languages": "Python, JavaScript, HTML, CSS, Java, C#, C++",
   "highlights": "AI in education · Presented to educators and school administrators at the Leading Schools of the Future Conference, including a Q&A on opportunities and challenges (2023).\nDesign thinking & mentoring · Developed MystiMuse through the NuVuX program and mentored fifth graders in design thinking (2023).\nClient web design · Designed and prototyped a website for Hawaii’s Plantation Village using Miro and Wix (2021).\nRecognition · WhiteHat earned second place at the Chapman GCI Spring Showcase (May 2026); Dean’s List, 2024–2025 and 2025–2026.",
-  "portrait": "assets/jacob-favela-portrait.jpg",
+  "portrait": "assets/jacob-favela-portrait.webp",
   "portraitAlt": "Jacob Favela wearing a Hawaiian shirt outside an engineering building."
 }
