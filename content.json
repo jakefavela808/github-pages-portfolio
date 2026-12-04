@@ -30,7 +30,7 @@
       "image": "assets/rollaball-level-one.webp",
       "imageAlt": "The first playable RollABall level, captured directly from its Unity scene.",
       "visual": "rollaball",
-      "playUrl": "games/rollaball/",
+      "playUrl": "games/rollaball/?v=level-one-2",
       "liveUrl": "",
       "sourceUrl": "",
       "cardSummary": "A roll-a-ball survival action game with enemy waves, character and ball choices, and upgrades.",
