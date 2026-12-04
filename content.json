@@ -8,7 +8,7 @@
   "email": "jacobfavela808@gmail.com",
   "linkedin": "https://www.linkedin.com/in/jacob-favela-130b3a271/",
   "github": "",
-  "resume": "assets/jacob-favela-resume-updated.pdf",
+  "resume": "assets/jacob-favela-resume-updated.pdf?v=ballblitz-final",
   "skills": [
     "Unity",
     "GitHub",
@@ -21,16 +21,16 @@
   ],
   "projects": [
     {
-      "title": "RollABall",
+      "title": "BallBlitz",
       "category": "Survival action game",
       "role": "Sole developer",
       "institution": "Chapman University",
       "year": "Aug–Dec 2026",
       "tools": "Unity, C#",
       "image": "assets/rollaball-level-one.webp",
-      "imageAlt": "The first playable RollABall level, captured directly from its Unity scene.",
+      "imageAlt": "The first playable BallBlitz level, captured directly from its Unity scene.",
       "visual": "rollaball",
-      "playUrl": "games/rollaball/?v=level-one-2",
+      "playUrl": "games/rollaball/?v=ballblitz-final",
       "liveUrl": "",
       "sourceUrl": "",
       "cardSummary": "A roll-a-ball survival action game with enemy waves, character and ball choices, and upgrades.",
